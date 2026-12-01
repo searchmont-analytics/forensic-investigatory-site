@@ -70,6 +70,8 @@
     portal: ['OLG', 'Architected a central results database on MS SQL Server and a results portal with drill-down to failed records, trends and alerts.'],
     alteryx: ['OLG', 'Developed data jobs in Alteryx with Power BI reporting, and Python and SQL analysis on Cloudera AI.'],
     sql: ['OLG', 'SQL across MS SQL Server, Impala, Hive, Sybase and DB2, with Parquet on the Cloudera data lake; reporting in Power BI and Cognos.'],
+    aml: ['OLG', 'Worked with OLG\'s anti-money laundering (AML) team to tune the Customer Hub matching algorithms so they better supported the team\'s investigations.'],
+    visio: ['OLG', 'Process mapping in MS Visio.'],
     match: ['OLG', 'Record matching, survivorship and golden-record processing on the Customer Hub (Siebel) project, with grey-area records isolated for steward review.'],
     bingo: ['OLG', 'System integration tester for electronic bingo, then administered the MGAM and eQube bingo gaming environments and enabled SIT and UAT.'],
     agco: ['Registration', 'Previously held AGCO Category 2 Gaming Assistant registration (No. 00190390), and ready to renew it.'],
@@ -80,16 +82,16 @@
   };
   var FIT = [
     ['Suspicious behaviour at lottery retail locations', 'Review complex lottery transactional data and provide analysis and insights to internal and external stakeholders to identify anomalous, suspicious or fraudulent behaviour at lottery retail locations.', ['lams', 'insider', 'invsupport', 'observe']],
-    ['Money laundering risk', 'Review complex transactional data and provide analysis and insights to internal and external stakeholders to identify potential money laundering risks.', ['fintrac', 'lams', 'purge']],
+    ['Money laundering risk', 'Review complex transactional data and provide analysis and insights to internal and external stakeholders to identify potential money laundering risks.', ['aml', 'fintrac', 'lams', 'purge']],
     ['Telling suspicious from merely unusual', 'Use advanced analytics, AI, machine learning and data science to identify trends, anomalies and emerging risks in large, complex datasets.', ['observe', 'ml', 'qualtrics', 'faiss', 'jhu']],
-    ['Advising investigators, the AGCO and the OPP', 'Provide expert advice and guidance to investigative teams, the AGCO and the OPP, explaining research processes and reporting findings to solidify investigations.', ['invsupport', 'opp', 'video', 'learn']],
+    ['Advising investigators, the AGCO and the OPP', 'Provide expert advice and guidance to investigative teams, the AGCO and the OPP, explaining research processes and reporting findings to solidify investigations.', ['invsupport', 'aml', 'opp', 'video']],
     ['Interviewing retailers and customers', 'Use strong interview techniques to solicit accurate information from retailers and customers in relation to an ongoing investigation.', ['nfpa1033', 'debrief', 'survey']],
     ['Judgement on retailer penalties', 'Determine accurate retailer penalties based on contractual requirements, history and the outcome of the investigation, supporting a robust retailer compliance program.', ['chiefcmd', 'legis', 'comply', 'purge']],
     ['Closing gaps in monitoring technology', 'Identify gaps in the technologies that monitor retailer behaviour and recommend technical enhancements for fraud detection and operational effectiveness.', ['framework', 'model', 'watsonx', 'rfp']],
     ['Summaries for internal and external stakeholders', 'Liaise with internal and external stakeholders, providing summaries and analysis of investigations into suspicious retailer behaviour or prize claim profiles.', ['opp', 'consult', 'survey', 'video']],
     ['Evidence that withstands legal scrutiny', 'Ensure all evidence, reports and notes are concise enough to withstand legal scrutiny in a court setting.', ['nfpa1033', 'records', 'portal']],
     ['Lottery products and game mechanics', 'Strong working knowledge of lottery products and game mechanics.', ['lams', 'insider', 'bingo', 'agco']],
-    ['Data, analytics and productivity tools', 'Relational databases, data visualization and process-mapping tools, and platforms such as SQL Server, Alteryx and Databricks.', ['sql', 'alteryx', 'portal', 'match']],
+    ['Data, analytics and productivity tools', 'Relational databases, data visualization and process-mapping tools, and platforms such as SQL Server, MS Visio, Alteryx and Databricks.', ['sql', 'alteryx', 'visio', 'portal']],
     ['Governance, privacy and regulatory compliance', 'Apply analytics with appropriate professional judgement, data governance, privacy and regulatory compliance standards.', ['govern', 'strategy', 'fintrac', 'purge']]
   ];
   var fitList = $('#fitList'), fitDetail = $('#fitDetail');
@@ -341,7 +343,7 @@
 
   /* ---------- skills ---------- */
   var SK = {
-    'Analytics platforms': ['IBM watsonx.data intelligence', 'IBM InfoSphere Information Governance Console', 'Information Analyzer', 'DataStage', 'Informatica Data Quality', 'Power BI', 'Alteryx', 'Cognos'],
+    'Analytics platforms': ['IBM watsonx.data intelligence', 'IBM InfoSphere Information Governance Console', 'Information Analyzer', 'DataStage', 'Informatica Data Quality', 'Power BI', 'Alteryx', 'Cognos', 'MS Visio'],
     'Data engineering': ['Cloudera Data Platform', 'Cloudera AI Workbench', 'Hadoop (HDFS)', 'Parquet', 'Hive', 'Impala', 'ETL to ELT', 'Python data pipelines', 'Data contracts'],
     'AI': ['Machine learning for seasonal anomaly detection', 'GitHub Copilot', 'Copilot Studio agents', 'MCP'],
     'Governance': ['DAMA-DMBOK', 'COBIT', 'Data owner and steward roles', 'Metadata and information lifecycle', 'Reference and master data management', 'Critical data elements'],
